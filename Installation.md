@@ -1,4 +1,15 @@
-## Installation
+## Web Installation
+Start with cloning or uploading shopavel:
+
+     git clone https://github.com/MeesyBE/Shopavel.git
+     
+Or download the zip file and upload the content via FTP
+
+Go to /install and follow the steps
+    
+
+
+## Manual Installation
 Start with cloning:
 
      git clone https://github.com/MeesyBE/Shopavel.git
